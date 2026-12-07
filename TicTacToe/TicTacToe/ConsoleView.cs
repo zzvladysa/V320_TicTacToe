@@ -26,5 +26,13 @@ namespace TicTacToe
             return cellValue.ToString();
 
         }
+        private void drawRow( Board board, int start)
+        {
+            string leftCell = GetCellText(board, start);
+            string middleCell = GetCellText(board, start + 1);
+            string rightCell = GetCellText(board, start + 2);
+
+            Console.WriteLine($"│ {leftCell} │ {middleCell} │ {rightCell} │");
+        }
     }
 }
